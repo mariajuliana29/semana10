@@ -1,0 +1,10 @@
+Las metodologías ágiles permiten organizar mejor el trabajo al dividir un proyecto en tareas pequeñas y priorizadas.
+Esto facilita que los equipos avancen de manera ordenada y puedan adaptarse a los cambios que surjan durante el desarrollo.
+La automatización también es una herramienta muy útil porque reduce el tiempo dedicado a tareas repetitivas y mejora la eficiencia
+de los procesos. Con herramientas como n8n es posible enviar notificaciones o realizar seguimientos sin necesidad de hacerlo manualmente.
+Por su parte, Telegram facilita la comunicación rápida entre los miembros de un equipo o una comunidad. Esto permite informar novedades,
+coordinar actividades y mantener a todos actualizados. Además, el uso de Git y GitHub ayuda a llevar un control de los cambios realizados y
+garantiza la trazabilidad del proyecto. Todo esto contribuye a un trabajo más organizado, transparente y colaborativo. También favorece una 
+mejor distribución de responsabilidades y un seguimiento constante de las tareas. En proyectos comunitarios, estas herramientas fortalecen la
+participación ciudadana y la coordinación entre los involucrados. Asimismo, promueven una gestión más eficiente de la información y de las actividades realizadas. 
+En conclusión, combinar metodologías ágiles, automatización y herramientas de comunicación mejora el desarrollo de soluciones tecnológicas y el trabajo en equipo.
